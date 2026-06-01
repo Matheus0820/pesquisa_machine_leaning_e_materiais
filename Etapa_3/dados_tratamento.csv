@@ -1,6 +1,6 @@
 Amostra;Rugosidade_Antes_Tratamento;Tempo;PreSputted;Fluxo_Gas;Amperagem;Voltagem;Rugosidade_Pos_Tratamento;Temperatura;Microdureza;
-AMI;0,76 / 0,86 / 0,80;5 HORAS;30 minutos;Argônio : 44 seta;0,44;700 V;0,34 / 0,24 / 0,36;320;139,1 / 146,0 / 132,0;
-AM II;0,82 / 0,80 / 0,86;5 HORAS;30 minutos;Argônio : 44 seta;0,55;700 V;0,68 / 0,60 / 0,78;380;312,1 / 234,7 / 256,3;
-AM III;0,72 / 0,66 / 0,68;5 HORAS;30 minutos;Argônio : 44 seta;0,55;700 V;0,84 / 0,70 / 0,82;410;363,6 / 342,9 / 430,6;
-AM IV;0,73 / 0,68 / 0,64;5 HORAS;30 minutos;Argônio : 44 seta;0,44;700 V;0,58 / 0,48 / 0,52;350;191,4 / 258,8 / 223,9;
-AM BASE;0,64 / 0,60 / 0,64;;;;;;;;112,6 / 129,2 / 125,1;
+AMI;0.76 / 0.86 / 0.80;5 HORAS;30 minutos;Argônio : 44 seta;0.44;700 V;0.34 / 0.24 / 0.36;320;139.1 / 146.0 / 132.0;
+AM II;0.82 / 0.80 / 0.86;5 HORAS;30 minutos;Argônio : 44 seta;0.55;700 V;0.68 / 0.60 / 0.78;380;312.1 / 234.7 / 256.3;
+AM III;0.72 / 0.66 / 0.68;5 HORAS;30 minutos;Argônio : 44 seta;0.55;700 V;0.84 / 0.70 / 0.82;410;363.6 / 342.9 / 430.6;
+AM IV;0.73 / 0.68 / 0.64;5 HORAS;30 minutos;Argônio : 44 seta;0.44;700 V;0.58 / 0.48 / 0.52;350;191.4 / 258.8 / 223.9;
+AM BASE;0.64 / 0.60 / 0.64;;;;;;;;112.6 / 129.2 / 125.1;
